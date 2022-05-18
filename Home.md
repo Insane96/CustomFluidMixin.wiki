@@ -1,10 +1,5 @@
 Welcome to the Custom Fluid Mixin wiki!
 Custom Fluid Mixin is a mod that let you change or add via datapacks what a flowing fluid should generate when touching other fluids/blocks
-
-## Example
-
-Here's an example datapack: 
-[ExampleCustomMixin.zip](https://github.com/Insane96/CustomFluidMixin/files/8720539/ExampleCustomMixin.zip)
  
 ## Properties
 * `flowing`: the block or block tag that's flowing
@@ -14,6 +9,11 @@ Here's an example datapack:
   * `block`: required for `type`: "block". The block generated from the mixing
   * `power`: required for `type`: "explosion". The power of the explosion generated from the mixing
   * `function`: required for `type`: "function". The function to execute from the mixing
+
+## Example
+
+Here's an example datapack: 
+[ExampleCustomMixin.zip](https://github.com/Insane96/CustomFluidMixin/files/8720539/ExampleCustomMixin.zip)
 
 Here's the jsons found in the `ExampleCustomMixin.zip`:
 
