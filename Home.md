@@ -4,20 +4,22 @@ Custom Fluid Mixin is a mod that let you change or add via datapacks what a flow
 Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`
  
 ## Properties
-* `flowing`: the block or block tag that's flowing
-* `blocks_nearby`: list of blocks or block tags nearby required for the result to apply
-* `result`:
-  * `type`: result type, can be "block", "explosion", "function"
-  * `block`: required for `type`: "block". The block generated from the mixing
-  * `power`: required for `type`: "explosion". The power of the explosion generated from the mixing
-  * `function`: required for `type`: "function". The function to execute from the mixing
+* `type`: mixin type, can be "fluid_mixin" or "block_transformation"
+* `flowing`: the block or block tag that's flowing. Mandatory
+* `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it. Mandatory for `type`: "block_transformation"
+* `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block for `type`: "fluid_mixin". Mandatory
+* `result`: Mandatory
+  * `type`: result type, can be "block", "explosion", "function". Mandatory
+  * `block`: The block generated from the mixing. Mandatory for result `type`: "block"
+  * `power`: The power of the explosion generated from the mixing. Mandatory for result `type`: "power"
+  * `function`: The function to execute from the mixing. Mandatory for result `type`: "function"
 
 ## Example
 
 Here's an example datapack: 
-[ExampleCustomMixin.zip](https://github.com/Insane96/CustomFluidMixin/files/8720539/ExampleCustomMixin.zip)
+[ExampleDataPack_1.2.0.zip](https://github.com/Insane96/CustomFluidMixin/files/8781340/ExampleDataPack_1.2.0.zip)
 
-Here's the jsons found in the `ExampleCustomMixin.zip`:
+Here's the jsons found in the Example DataPack:
 
 ### `block.json`
 ```json
@@ -31,6 +33,22 @@ Here's the jsons found in the `ExampleCustomMixin.zip`:
     "result": {
         "type": "block",
         "block": "minecraft:diamond_ore"
+    }
+}
+```
+
+### `sand_to_glass.json`
+```json
+{
+    "type": "block_transform",
+    "flowing": "#minecraft:lava",
+    "block_to_transform": "#minecraft:sand",
+    "blocks_nearby": [
+        "minecraft:magma_block"
+    ],
+    "result": {
+        "type": "block",
+        "block": "minecraft:glass"
     }
 }
 ```
