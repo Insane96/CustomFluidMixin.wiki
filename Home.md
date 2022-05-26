@@ -4,9 +4,9 @@ Custom Fluid Mixin is a mod that let you change or add via datapacks what a flow
 Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`
  
 ## Properties
-* `type`: mixin type, can be "fluid_mixin" or "block_transformation"
+* `type`: mixin type, can be "fluid_mixin" or "block_transform"
 * `flowing`: the block or block tag that's flowing. Mandatory
-* `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it. Mandatory for `type`: "block_transformation"
+* `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it. Mandatory for `type`: "block_transform"
 * `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block for `type`: "fluid_mixin". Mandatory
 * `result`: Mandatory
   * `type`: result type, can be "block", "explosion", "function". Mandatory
@@ -24,6 +24,7 @@ Here's the jsons found in the Example DataPack:
 ### `block.json`
 ```json
 {
+    "type": "flowing_block",
     "flowing": "#minecraft:lava",
     "blocks_nearby": [
         "minecraft:diamond_block",
@@ -56,6 +57,7 @@ Here's the jsons found in the Example DataPack:
 ### `explosion.json`
 ```json
 {
+    "type": "flowing_block",
     "flowing": "#minecraft:lava",
     "blocks_nearby": [
         "minecraft:obsidian",
@@ -72,6 +74,7 @@ Here's the jsons found in the Example DataPack:
 ### `function.json`
 ```json
 {
+    "type": "flowing_block",
     "flowing": "#minecraft:lava",
     "blocks_nearby": [
         "minecraft:wither_skeleton_skull",
