@@ -7,7 +7,7 @@ As of 1.1.0 the mixins will show in JEI!
  
 ## Properties
 * `type`: mixin type, can be "fluid_mixin" or "block_transform"
-* `flowing`: the block or block tag that's flowing. Mandatory
+* `flowing`: the fluid tag that's flowing (tags require a # before the name). Mandatory
 * `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it. Mandatory for `type`: "block_transform"
 * `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block for `type`: "fluid_mixin". Mandatory
 * `result`: Mandatory
