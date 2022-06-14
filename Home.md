@@ -15,6 +15,7 @@ As of 1.1.0 the mixins will show in JEI!
   * `block`: The block generated from the mixing. Mandatory for result `type`: "block"
   * `power`: The power of the explosion generated from the mixing. Mandatory for result `type`: "power"
   * `function`: The function to execute from the mixing. Mandatory for result `type`: "function"
+  * `chance`: Chance for this result to happen.
 
 ## Example
 
