@@ -5,20 +5,34 @@ Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`.
 
 As of 1.1.0 the mixins will show in JEI!
  
-## Properties
-* `type`: mixin type, can be "fluid_mixin" or "block_transform"
-* `flowing`: the fluid tag that's flowing (tags require a # before the name). Mandatory
-* `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it. Mandatory for `type`: "block_transform"
-* `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block for `type`: "fluid_mixin". Mandatory
-* `result`: Mandatory
-  * `type`: result type, can be "block", "explosion", "function". Mandatory
-  * `block`: The block generated from the mixing. Mandatory for result `type`: "block"
-  * `power`: The power of the explosion generated from the mixing. Mandatory for result `type`: "power"
-  * `function`: The function to execute from the mixing. Mandatory for result `type`: "function"
-  * `chance`: Chance for this result to happen.
+# Definition
+Fields are mandatory unless specified
+* `type`: mixin type, can be ["flowing_block"](#fields-for-flowing_block) or ["block_transform"](#fields-for-block_transform)
+* `flowing`: the **fluid tag** (e.g. don't use "minecraft:water", use "#minecraft:water") that's flowing
+* `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block. Must use **fluid tags** for fluids
+* `fizz`: If the fizz animation will be played (sound + particles)
+* [`result`](#result): Object that contains data about what's gonna happen when the mixin succeeds
+
+## Fields for "flowing_block"
+No specific fields
+
+## Fields for "block_transform"
+* `block_to_transform`: block or block tag that will transform when `flowing` block, flows near it
+
+## Result
+* `type`: result type, can be "block", "explosion", "function"
+* `chance`: Chance for the mixin to succeed
+
+### "block" result
+* `block`: The block generated from the mixing
+
+### "explosion" result
+* `power`: The power of the explosion generated from the mixing
+
+### "function" result
+* `function`: The function to execute from the mixing
 
 ## Example
-
 Here's an example datapack: 
 [ExampleDataPack_1.2.0.zip](https://github.com/Insane96/CustomFluidMixin/files/8781340/ExampleDataPack_1.2.0.zip)
 
