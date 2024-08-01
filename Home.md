@@ -83,7 +83,7 @@ Here's the jsons found in the Example DataPack:
     ],
     "result": {
         "type": "explosion",
-        "power": 2
+        "explosion_power": 2
     }
 }
 ```
