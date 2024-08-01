@@ -28,6 +28,7 @@ No specific fields
 
 ### "explosion" result
 * `power`: The power of the explosion generated from the mixing
+* `fire`: If the explosion generates fire
 
 ### "function" result
 * `function`: The function to execute from the mixing
