@@ -27,7 +27,7 @@ No specific fields
 * `block`: The block generated from the mixing
 
 ### "explosion" result
-* `power`: The power of the explosion generated from the mixing
+* `explosion_power`: The power of the explosion generated from the mixing
 * `fire`: If the explosion generates fire
 
 ### "function" result
