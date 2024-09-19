@@ -2,8 +2,6 @@ Welcome to the Custom Fluid Mixin wiki!
 Custom Fluid Mixin is a mod that let you change or add via datapacks what a flowing fluid should generate when touching other fluids/blocks.
 
 Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`.
-
-As of 1.1.0 the mixins will show in JEI!
  
 # Definition
 Fields are mandatory unless specified
@@ -23,8 +21,8 @@ No specific fields
 * `type`: result type, can be "block", "explosion", "function"
 * `chance`: Chance for the mixin to succeed
 
-### "block" result
-* `block`: The block generated from the mixing
+### "blocks" result
+* `blocks`: The block generated from the mixing or a list of blocks with weights.
 
 ### "explosion" result
 * `explosion_power`: The power of the explosion generated from the mixing
@@ -33,13 +31,12 @@ No specific fields
 ### "function" result
 * `function`: The function to execute from the mixing
 
-## Example
+## Example [OUTDATED]
 Here's an example datapack: 
 [ExampleDataPack_1.2.0.zip](https://github.com/Insane96/CustomFluidMixin/files/8781340/ExampleDataPack_1.2.0.zip)
 
-Here's the jsons found in the Example DataPack:
-
-### `block.json`
+### `blocks` example
+80% chance for stone, 20% for diamond ore
 ```json
 {
     "type": "flowing_block",
@@ -50,8 +47,17 @@ Here's the jsons found in the Example DataPack:
         "#minecraft:water"
     ],
     "result": {
-        "type": "block",
-        "block": "minecraft:diamond_ore"
+        "type": "blocks",
+        "blocks": [
+            {
+                "block": "minecraft:stone",
+                "weight": 4
+            },
+            {
+                "block": "minecraft:diamond_ore",
+                "weight": 1
+            }
+        ]
     }
 }
 ```
@@ -66,8 +72,8 @@ Here's the jsons found in the Example DataPack:
         "minecraft:magma_block"
     ],
     "result": {
-        "type": "block",
-        "block": "minecraft:glass"
+        "type": "blocks",
+        "blocks": "minecraft:glass"
     }
 }
 ```
@@ -88,7 +94,6 @@ Here's the jsons found in the Example DataPack:
 }
 ```
 
-
 ### `function.json`
 ```json
 {
@@ -105,7 +110,6 @@ Here's the jsons found in the Example DataPack:
     }
 }
 ```
-
 
 ### `summon_wither.mcfunction`
 ```mcfunction
