@@ -31,8 +31,8 @@ No specific fields
 ### "function" result
 * `function`: The function to execute from the mixing
 
-## Example [OUTDATED]
-Here's an example datapack: 
+## Example
+Here's an example datapack [OUTDATED]: 
 [ExampleDataPack_1.2.0.zip](https://github.com/Insane96/CustomFluidMixin/files/8781340/ExampleDataPack_1.2.0.zip)
 
 ### `blocks` example
