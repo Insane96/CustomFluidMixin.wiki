@@ -32,7 +32,8 @@ No specific fields
 * `function`: The function to execute from the mixing
 
 ## Example
-
+### Example Data Pack
+[ExampleDataPack-1.5.1.zip](https://github.com/user-attachments/files/18631769/ExampleDataPack-1.5.1.zip)
 
 ### `blocks` example
 80% chance for stone, 20% for diamond ore
