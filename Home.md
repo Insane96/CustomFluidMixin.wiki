@@ -32,8 +32,7 @@ No specific fields
 * `function`: The function to execute from the mixing
 
 ## Example
-Here's an example datapack [OUTDATED]: 
-[ExampleDataPack_1.2.0.zip](https://github.com/Insane96/CustomFluidMixin/files/8781340/ExampleDataPack_1.2.0.zip)
+
 
 ### `blocks` example
 80% chance for stone, 20% for diamond ore
