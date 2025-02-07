@@ -10,6 +10,7 @@ Fields are mandatory unless specified
 * `blocks_nearby`: list of blocks or block tags nearby required for the result to apply. Requires at least one block. Must use **fluid tags** for fluids
 * `fizz`: If the fizz animation will be played (sound + particles)
 * [`result`](#result): Object that contains data about what's gonna happen when the mixin succeeds
+* `jei_only`: If true will make the transformation will only show on JEI and not happen in the world. Useful if the transformation is already added by other mods and you want to add the mixin to JEI
 
 ## Fields for "flowing_block"
 No specific fields
