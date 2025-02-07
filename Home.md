@@ -1,6 +1,8 @@
 Welcome to the Custom Fluid Mixin wiki!
 Custom Fluid Mixin is a mod that let you change or add via datapacks what a flowing fluid should generate when touching other fluids/blocks.
 
+**Updated to 1.6.0**
+
 Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`.
  
 # Definition
@@ -23,7 +25,11 @@ No specific fields
 * `chance`: Chance for the mixin to succeed
 
 ### "blocks" result
-* `blocks`: The block generated from the mixing or a list of blocks with weights.
+* `blocks`: The possible blocks to generate from the mixing with weights. Either this or `block` must be present
+  * A single block with weight
+    * `block`: The block id
+    * `weight`: The weight to choose this block to generate
+* `block`: The block id to generate. Either this or `blocks` must be present
 
 ### "explosion" result
 * `explosion_power`: The power of the explosion generated from the mixing
@@ -34,88 +40,4 @@ No specific fields
 
 ## Example
 ### Example Data Pack
-[ExampleDataPack-1.5.1.zip](https://github.com/user-attachments/files/18631769/ExampleDataPack-1.5.1.zip)
-
-### `blocks` example
-80% chance for stone, 20% for diamond ore
-```json
-{
-    "type": "flowing_block",
-    "flowing": "#minecraft:lava",
-    "blocks_nearby": [
-        "minecraft:diamond_block",
-        "minecraft:beacon",
-        "#minecraft:water"
-    ],
-    "result": {
-        "type": "blocks",
-        "blocks": [
-            {
-                "block": "minecraft:stone",
-                "weight": 4
-            },
-            {
-                "block": "minecraft:diamond_ore",
-                "weight": 1
-            }
-        ]
-    }
-}
-```
-
-### `sand_to_glass.json`
-```json
-{
-    "type": "block_transform",
-    "flowing": "#minecraft:lava",
-    "block_to_transform": "#minecraft:sand",
-    "blocks_nearby": [
-        "minecraft:magma_block"
-    ],
-    "result": {
-        "type": "blocks",
-        "blocks": "minecraft:glass"
-    }
-}
-```
-
-### `explosion.json`
-```json
-{
-    "type": "flowing_block",
-    "flowing": "#minecraft:lava",
-    "blocks_nearby": [
-        "minecraft:obsidian",
-        "#minecraft:water"
-    ],
-    "result": {
-        "type": "explosion",
-        "explosion_power": 2
-    }
-}
-```
-
-### `function.json`
-```json
-{
-    "type": "flowing_block",
-    "flowing": "#minecraft:lava",
-    "blocks_nearby": [
-        "minecraft:wither_skeleton_skull",
-        "minecraft:creeper_head",
-        "minecraft:soul_sand"
-    ],
-    "result": {
-        "type": "function",
-        "function": "examplefluidmixin:summon_wither"
-    }
-}
-```
-
-### `summon_wither.mcfunction`
-```mcfunction
-fill ~-2 ~-2 ~-2 ~2 ~2 ~2 air
-particle explosion_emitter ~ ~ ~
-summon lightning_bolt ~ ~ ~
-summon wither ~ ~ ~ {Invul:1}
-```
+[ExampleDataPack-1.6.0.zip](https://github.com/user-attachments/files/18704788/ExampleDataPack-1.6.0.zip)
