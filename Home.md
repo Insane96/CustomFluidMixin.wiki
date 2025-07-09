@@ -24,7 +24,7 @@ No specific fields
 * `type`: result type, can be "block", "explosion", "function"
 * `chance`: Chance for the mixin to succeed
 
-### "blocks" result
+### "block" result
 * `blocks`: The possible blocks to generate from the mixing with weights. Either this or `block` must be present
   * A single block with weight
     * `block`: The block id
