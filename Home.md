@@ -1,7 +1,7 @@
 Welcome to the Custom Fluid Mixin wiki!
 Custom Fluid Mixin is a mod that let you change or add via datapacks what a flowing fluid should generate when touching other fluids/blocks.
 
-**Updated to 1.6.0**
+**Updated to 1.6.1**
 
 Fluid mixins are placed in `data/<namespace>/custom_fluid_mixin`.
  
