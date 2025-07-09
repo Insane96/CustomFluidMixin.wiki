@@ -40,4 +40,5 @@ No specific fields
 
 ## Example
 ### Example Data Pack
-[ExampleDataPack-1.6.0.zip](https://github.com/user-attachments/files/18704788/ExampleDataPack-1.6.0.zip)
+[ExampleDataPack-1.6.1.zip](https://github.com/user-attachments/files/21137501/ExampleDataPack-1.6.1.zip)
+
